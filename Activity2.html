@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity 2</title>
+</head> 
+<body>
+    <h4>Current Hour and greetings appear when you click the Try it button.</h4>
+    <p>click the button to get a time bases greeting</p>
+    <button onclick="displayGreeting()">Try it</button>
+    <p id = "hour"></p>
+    <p id="greet"></p>
+
+    <script>
+        function displayGreeting()
+        {
+            let greeting;
+            let time = new Date().getHours();
+
+            if (time < 12)
+        {
+                greeting = "Good Morning";
+            }
+            else if (time < 20)
+            {
+                greeting = "Good Afternoon";
+            }
+            else
+            {
+                greeting = "Good Evening";
+            }
+
+            document.getElementById("hour").innerHTML = "Current Hour: " + time;
+            document.getElementById("greet").innerHTML = greeting;
+        }
+    </script>
+</body>
+</html>
